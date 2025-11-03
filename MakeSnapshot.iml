@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_17">
+    <output url="file://$MODULE_DIR$/target/classes" />
+    <output-test url="file://$MODULE_DIR$/target/test-classes" />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test/resources" type="java-test-resource" />
+      <excludeFolder url="file://$MODULE_DIR$/target" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-plugin-api:2.0" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-project:2.0.6" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-settings:2.0.6" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-profile:2.0.6" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-model:2.0.6" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-artifact-manager:2.0.6" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven.wagon:wagon-provider-api:1.0-beta-2" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-plugin-registry:2.0.6" level="project" />
+    <orderEntry type="library" name="Maven: org.codehaus.plexus:plexus-utils:1.4.1" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-artifact:2.0.6" level="project" />
+    <orderEntry type="library" name="Maven: org.codehaus.plexus:plexus-container-default:1.0-alpha-9-stable-1" level="project" />
+    <orderEntry type="library" name="Maven: classworlds:classworlds:1.1-alpha-2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: junit:junit:4.13.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.hamcrest:hamcrest-core:1.3" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven.plugin-tools:maven-plugin-annotations:3.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.apache.maven.plugin-testing:maven-plugin-testing-harness:3.3.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: commons-io:commons-io:2.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.codehaus.plexus:plexus-archiver:2.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.codehaus.plexus:plexus-io:2.0.4" level="project" />
+    <orderEntry type="library" name="Maven: org.projectlombok:lombok:1.18.36" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: org.codehaus.plexus:plexus-xml:4.0.0" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-xml-impl:4.0.0-alpha-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-xml:4.0.0-alpha-5" level="project" />
+    <orderEntry type="library" name="Maven: org.eclipse.sisu:org.eclipse.sisu.plexus:0.3.5" level="project" />
+    <orderEntry type="library" name="Maven: org.eclipse.sisu:org.eclipse.sisu.inject:0.3.5" level="project" />
+    <orderEntry type="library" name="Maven: org.codehaus.plexus:plexus-component-annotations:1.5.5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-core:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-di:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-di:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-meta:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-settings-builder:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-settings:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-builder-support:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.codehaus.plexus:plexus-sec-dispatcher:4.0.1" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-toolchain-model:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-toolchain:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-toolchain-builder:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.codehaus.plexus:plexus-interpolation:1.27" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-repository-metadata:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-metadata:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-model-builder:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-model:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: com.fasterxml.woodstox:woodstox-core:7.0.0" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-core:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-plugin:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-spi:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-api-impl:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.codehaus.woodstox:stax2-api:4.2.2" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-jline:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.jline:jline-reader:3.27.1" level="project" />
+    <orderEntry type="library" name="Maven: org.jline:jline-terminal:3.27.1" level="project" />
+    <orderEntry type="library" name="Maven: org.jline:jline-style:3.27.1" level="project" />
+    <orderEntry type="library" name="Maven: org.jline:jline-builtins:3.27.1" level="project" />
+    <orderEntry type="library" name="Maven: org.jline:jline-console-ui:3.27.1" level="project" />
+    <orderEntry type="library" name="Maven: org.jline:jline-terminal-jni:3.27.1" level="project" />
+    <orderEntry type="library" name="Maven: org.jline:jline-native:3.27.1" level="project" />
+    <orderEntry type="library" name="Maven: org.jline:jansi-core:3.27.1" level="project" />
+    <orderEntry type="library" name="Maven: javax.inject:javax.inject:1" level="project" />
+    <orderEntry type="library" name="Maven: javax.annotation:javax.annotation-api:1.3.2" level="project" />
+    <orderEntry type="library" name="Maven: org.codehaus.plexus:plexus-interactivity-api:1.3" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven:maven-logging:4.0.0-beta-5" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven.resolver:maven-resolver-api:2.0.2" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven.resolver:maven-resolver-spi:2.0.2" level="project" />
+    <orderEntry type="library" name="Maven: com.google.code.gson:gson:2.11.0" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven.resolver:maven-resolver-util:2.0.2" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven.resolver:maven-resolver-impl:2.0.2" level="project" />
+    <orderEntry type="library" name="Maven: org.apache.maven.resolver:maven-resolver-named-locks:2.0.2" level="project" />
+    <orderEntry type="library" name="Maven: org.codehaus.plexus:plexus-classworlds:2.8.0" level="project" />
+    <orderEntry type="library" name="Maven: org.slf4j:slf4j-api:2.0.16" level="project" />
+    <orderEntry type="library" name="Maven: org.dom4j:dom4j:2.1.1" level="project" />
+  </component>
+</module>
